@@ -1,6 +1,6 @@
 Para instalar GIT, lo primero que tienes que hacer es descargar desde el sitio oficial:
 
-### [Pagina Oficial GIT](https://git-scm.com/)
+###  [Pagina Oficial GIT](https://git-scm.com/)
 
 Sección *"Downloads"* y seleccionamos nuestro sistema operativo (SO), aunque el sitio oficial detecta el SO y la versión indicada, pero esto no siempre funciona.
 
