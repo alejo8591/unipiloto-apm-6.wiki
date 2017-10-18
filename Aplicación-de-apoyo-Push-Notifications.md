@@ -8,7 +8,7 @@ Para el envió de los push notifications [les expondría una aplicación](http:/
 | Resource | https://pacific-spire-45725.herokuapp.com/api/v1/one-signal/send-message                                    |
 |----------|-------------------------------------------------------------------------------------------------------------|
 | Method   | POST                                                                                                        |
-| Body     | {"user_auth_key": "USER_AUTH_KEY", "app_auth_key": "REST_API_KEY", "app_id": "APP_ID","message": "Mensaje"} |
+| Body     | {"user_auth_key": ["USER_AUTH_KEY"](https://github.com/alejo8591/unipiloto-apm-6/wiki/Aplicaci%C3%B3n-de-apoyo-Push-Notifications#obtener-el-user_auth_key), "app_auth_key": "REST_API_KEY", "app_id": "APP_ID","message": "Mensaje"} |
 
 ### Obtener el _USER_AUTH_KEY_
 
