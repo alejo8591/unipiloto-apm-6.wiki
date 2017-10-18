@@ -10,11 +10,18 @@ Para el envió de los push notifications [les expondría una aplicación publica
 | Method   | POST                                                                                                        |
 | Content-Type   | Application/json                                                                                                        |
 | Body     | {"user_auth_key": ["USER_AUTH_KEY"](https://github.com/alejo8591/unipiloto-apm-6/wiki/Aplicaci%C3%B3n-de-apoyo-Push-Notifications#obtener-el-user_auth_key), "app_auth_key":["REST_API_KEY"](https://github.com/alejo8591/unipiloto-apm-6/wiki/Aplicaci%C3%B3n-de-apoyo-Push-Notifications#obtener-el-rest_api_key), "app_id": ["APP_ID"](https://github.com/alejo8591/unipiloto-apm-6/wiki/Aplicaci%C3%B3n-de-apoyo-Push-Notifications#obtener-el-app_id),"message": "Mensaje para enviar en el push notification"} |
+
+## Aplicaciones y/o proyectos creados en _OneSignal_ para las pruebas del servicio
+![gif_1](http://g.recordit.co/xZ5jTFgzmb.gif)
+
+![gif_2](http://g.recordit.co/bfbwvtOnim.gif)
+![gif_3](http://g.recordit.co/eXzKcO0Y84.gif)
+
 ### Prueba de mensaje desde App _lab11001_
-![gif](http://g.recordit.co/p9Knz7PaKn.gif)
+![gif_4](http://g.recordit.co/p9Knz7PaKn.gif)
 
 ### Prueba de mensaje desde App _lab11002_
-![gif](http://g.recordit.co/Am1eYP9wov.gif)
+![gif_5](http://g.recordit.co/Am1eYP9wov.gif)
 
 ### Obtener el _USER_AUTH_KEY_
 Debe buscar la opción en la parte inferior izquierda llamada _**Account > Account & API Keys**_
