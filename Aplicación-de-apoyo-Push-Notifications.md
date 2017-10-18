@@ -15,4 +15,3 @@ Para el envió de los push notifications [les expondría una aplicación](http:/
 ### Obtener el _REST_API_KEY_
 
 ### Obtener el _APP_ID_
-
