@@ -8,7 +8,7 @@ Para el envió de los push notifications [les expondría una aplicación](http:/
 | Resource | https://pacific-spire-45725.herokuapp.com/api/v1/one-signal/send-message                                    |
 |----------|-------------------------------------------------------------------------------------------------------------|
 | Method   | POST                                                                                                        |
-| Body     | {"user_auth_key": ["USER_AUTH_KEY"](https://github.com/alejo8591/unipiloto-apm-6/wiki/Aplicaci%C3%B3n-de-apoyo-Push-Notifications#obtener-el-user_auth_key), "app_auth_key": "REST_API_KEY", "app_id": "APP_ID","message": "Mensaje"} |
+| Body     | {"user_auth_key": ["USER_AUTH_KEY"](https://github.com/alejo8591/unipiloto-apm-6/wiki/Aplicaci%C3%B3n-de-apoyo-Push-Notifications#obtener-el-user_auth_key), "app_auth_key":["REST_API_KEY"](https://github.com/alejo8591/unipiloto-apm-6/wiki/Aplicaci%C3%B3n-de-apoyo-Push-Notifications#obtener-el-rest_api_key), "app_id": ["APP_ID"](https://github.com/alejo8591/unipiloto-apm-6/wiki/Aplicaci%C3%B3n-de-apoyo-Push-Notifications#obtener-el-app_id),"message": "Mensaje"} |
 
 ### Obtener el _USER_AUTH_KEY_
 Debe buscar la opción en la parte inferior izquierda llamada _**Account > Account & API Keys**_
@@ -25,3 +25,9 @@ Ahora si el dato _REST_API_KEY_
 ![img_5](https://www.dropbox.com/s/cbadf57phhgxr61/img_5.png?raw=1)
 
 ### Obtener el _APP_ID_
+Dentro del proyecto y/o application creado en OneSignal buscar la opción _**App Settings**_ 
+![img_3](https://www.dropbox.com/s/hxao6bpws33ubx3/img_3.png?raw=1)
+Allí la opción en la parte superior derecha _**Keys & IDs**_ 
+![img_4](https://www.dropbox.com/s/j9ixcqk2vb0m1hs/img_4.png?raw=1)
+Ahora si el dato _APP_ID_
+![img_6](https://www.dropbox.com/s/r42r8vdhpz2unjx/img_6.png?raw=1)
