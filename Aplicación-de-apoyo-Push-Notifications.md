@@ -13,7 +13,7 @@ Para el envió de los push notifications [les expondría una aplicación](http:/
 ### Obtener el _USER_AUTH_KEY_
 Debe buscar la opción en la parte inferior izquierda llamada _**Account > Account & API Keys**_
 ![img_1](https://photos-6.dropbox.com/t/2/AAD6hrr7ESfOBxANQpX6oDR8SKVowo9yr-VO5bTipVJrnA/12/11684625/png/32x32/3/1508317200/0/2/img_1.png/EPas2QgY1OceIAcoBw/AEzlRaAFQf5n94AYNxAgvdfzavrXY3E6W8Db4ZUZslY?dl=0&size=1280x960&size_mode=3)
-
+Dentro de las opciones de configuración el ítem llamado _**User Auth Key:**_ 
 ![img_2](https://photos-1.dropbox.com/t/2/AAA_vaPP079UuCjLxM2rd3uVPo6faESxSOHHL0yacA0tUw/12/11684625/png/32x32/3/1508317200/0/2/img_2.png/EPas2QgY1eceIAcoBw/RYy2CjMmePs47a3llIS52fojLQIi1vQXFbWR5V5OZ5k?dl=0&size=1280x960&size_mode=3)
 
 ### Obtener el _REST_API_KEY_
