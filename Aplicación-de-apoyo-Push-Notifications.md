@@ -12,14 +12,16 @@ Para el envió de los push notifications [les expondría una aplicación](http:/
 
 ### Obtener el _USER_AUTH_KEY_
 Debe buscar la opción en la parte inferior izquierda llamada _**Account > Account & API Keys**_
-![img_1](https://photos-6.dropbox.com/t/2/AAD6hrr7ESfOBxANQpX6oDR8SKVowo9yr-VO5bTipVJrnA/12/11684625/png/32x32/3/1508317200/0/2/img_1.png/EPas2QgY1OceIAcoBw/AEzlRaAFQf5n94AYNxAgvdfzavrXY3E6W8Db4ZUZslY?dl=0&size=1280x960&size_mode=3)
+![img_1](https://www.dropbox.com/s/snzpb2k5vwrr0cp/img_1.png?raw=1)
 Dentro de las opciones de configuración el ítem llamado _**User Auth Key:**_ 
-![img_2](https://photos-1.dropbox.com/t/2/AAA_vaPP079UuCjLxM2rd3uVPo6faESxSOHHL0yacA0tUw/12/11684625/png/32x32/3/1508317200/0/2/img_2.png/EPas2QgY1eceIAcoBw/RYy2CjMmePs47a3llIS52fojLQIi1vQXFbWR5V5OZ5k?dl=0&size=1280x960&size_mode=3)
+![img_2](https://www.dropbox.com/s/71kycxdxwavh6th/img_2.png?raw=1)
 
 ### Obtener el _REST_API_KEY_
 Dentro del proyecto y/o application creado en OneSignal buscar la opción _**App Settings**_ 
-![img_3](https://photos-5.dropbox.com/t/2/AACBtATdaWurG7K-8Zzvg1nDosYoqdK8z_N495UIzXOwYA/12/11684625/png/32x32/1/_/1/2/img_3.png/EPas2QgY1eceIAcoBw/84fmCjiQqNA_abEFlcvtm5sGW5bc_t-qWdZ7e5deNGA?size=1280x960&size_mode=3)
+![img_3](https://www.dropbox.com/s/hxao6bpws33ubx3/img_3.png?raw=1)
 Allí la opción en la parte superior derecha _**Keys & IDs**_ 
-![img_4](https://photos-5.dropbox.com/t/2/AAC9x1CHEiOrIQkvtAp3HbAOidGGvuYft5rKmOHSxRFK6w/12/11684625/png/32x32/1/_/1/2/img_4.png/EPas2QgY1eceIAcoBw/ubjXxGjPySLWpPS5i2_w42Vxd0Cg2VVqm5p31JYhw8s?size=1280x960&size_mode=3)
+![img_4](https://www.dropbox.com/s/j9ixcqk2vb0m1hs/img_4.png?raw=1)
+Ahora si el dato _REST_API_KEY_
+![img_5](https://www.dropbox.com/s/cbadf57phhgxr61/img_5.png?raw=1)
 
 ### Obtener el _APP_ID_
